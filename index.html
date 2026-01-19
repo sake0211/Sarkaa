@@ -1,60 +1,39 @@
 <!DOCTYPE html>
 <html lang="mn">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Astor</title>
-        <link rel="stylesheet" href="css/component.css">
-    </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASTOR</title>
+  <link rel="stylesheet" href="css/component.css" />
+</head>
 <body>
 
-    <nav class="navbar">
-        <div class="logo"></div>
+  <nav class="navbar">
+    <div class="logo">ASTOR</div>
 
-    <!-- Hamburger icon (desktop + mobile) -->
-        <ul class="section-selector">
-            <li><a href="#home">Нүүр</a></li>
-            <li><a href="#articles">Мэдээлэл</a></li>
-            <li><a href="#lessons">Сургалт</a></li>
-            <li><a href="#about">Бидний тухай</a></li>
-        </ul>
+    <ul class="section-selector">
+      <li><a href="#home">Нүүр</a></li>
+      <li><a href="#about">Мэдээлэл</a></li>
+      <li><a href="#courses">Сургалт</a></li>
+      <li><a href="#contact">Холбоо барих</a></li>
+    </ul>
 
-        <div class="menu-icon" id="menuIcon">
-                <span></span>
-                <span></span>
-                <span></span>
-        </div>
+    <div class="menu-icon" id="menuIcon">☰</div>
+  </nav>
 
-    <!-- Menu -->
-        <ul class="menu" id="menu">
-                <li><a href="#home">Нүүр</a></li>
-                <li><a href="physics.html">Физик</a></li>
-                <li><a href="chemical.html">Хими</a></li>
-                <li><a href="biology.html">Биологи</a></li>
-        </ul>
-    </nav>
+  <div class="menu" id="menu">
+    <a href="#physics">Физик</a>
+    <a href="#chemistry">Хими</a>
+    <a href="#biology">Биологи</a>
+  </div>
 
-<!-- Sections -->
-    <section id="home">
-        <h1>Нүүр</h1>
-        <p></p>
-    </section>
+  <main class="content">
+    <section id="home"><h1>Нүүр</h1></section>
+    <section id="about"><h1>Мэдээлэл</h1></section>
+    <section id="courses"><h1>Сургалт</h1></section>
+    <section id="contact"><h1>Холбоо барих</h1></section>
+  </main>
 
-    <section id="articles">
-        <h2>Мэдээлэл</h2>
-        <p></p>
-    </section>
-
-    <section id="lessons">
-        <h2>Сургалт</h2>
-        <p></p>
-    </section>
-
-    <section id="about">
-        <h2>Бидний тухай</h2>
-        <p></p>
-    </section>
-
-    <script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
